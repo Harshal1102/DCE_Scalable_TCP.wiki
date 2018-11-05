@@ -30,7 +30,7 @@ Khanak and Sravani-
 
 2. On 31/10 we met Apoorva ma'am and ran the dumbbell topology to plot individual graphs of cwnd data of both Linux and ns-3 stack and cleared their doubts.
 
-3. On 1/11 created a 
+3. On 1/11 created a GitHub Repository.
 
 ### 2/11-9/11
 
@@ -47,3 +47,5 @@ Khanak, Harshal, Sravani-
 5.On 5/11 we met Shikha ma'am to clear doubts regarding the the research paper on Scalable TCP.
 
 6.On 6/11 we altered the value of Bandwidth speed and Delay in the gfc-dumbbell code and plotted the cwnd data graphs again.
+
+7.On
