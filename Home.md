@@ -30,6 +30,8 @@ Khanak and Sravani-
 
 2. On 31/10 we met Apoorva ma'am and ran the dumbbell topology to plot individual graphs of cwnd data of both Linux and ns-3 stack and cleared their doubts.
 
+3. On 1/11 created a 
+
 ### 2/11-9/11
 
 Khanak, Harshal, Sravani-
