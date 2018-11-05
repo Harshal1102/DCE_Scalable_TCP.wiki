@@ -32,7 +32,7 @@ Khanak and Sravani-
 
 3. On 1/11, created a GitHub Repository.
 
-### 2/11-9/11
+### 2/11 to 9/11
 
 Khanak, Harshal, Sravani-
 
