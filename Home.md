@@ -1,6 +1,6 @@
 Welcome to the DCE_Scalable_TCP wiki!
 
-5/10 to 12/10 
+# 5/10 to 12/10 
 Harshal -
 1. Installed DCE.
 2. As instructed by Apoorva ma'am, created a 3 node topology.
