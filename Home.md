@@ -42,7 +42,7 @@ Khanak, Harshal, Sravani-
 
 3.On 3/11, we Plotted the overlapping graphs of Queue Occupancy.  
 
-4.On 5/11, started populating the wiki.
+4.On 4/11, started populating the wiki.
 
 5.On 5/11, we met Apoorva ma'am to inquire about the shape of our graphs.
 
