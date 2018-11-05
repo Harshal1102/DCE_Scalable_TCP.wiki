@@ -1,24 +1,28 @@
 Welcome to the DCE_Scalable_TCP wiki!
 
-# 5/10 to 12/10 
+### 5/10 to 12/10 
+
 Harshal -
+
 1. Installed DCE.
+
 2. As instructed by Apoorva ma'am, created a 3 node topology.
+
 3. Ran the DCE-iperf code using the scalable TCP on both Linux and ns-3 stack.
 
-12/10 to 20/10
+### 12/10 to 20/10
 1. Dusshera holidays
 
-12/10 to 19/10
+### 12/10 to 19/10
 1. Installation of DCE completed.
 
-19/10 to 26/10 
+### 19/10 to 26/10 
 
 1. Meeting with Mohit sir on 19th and we got instructions to use a dumbbell topology.
 
 2. Understood what was expected from us in the project.
 
-26/10 to 2/11
+### 26/10 to 2/11
 
 Khanak and Sravani-
 
@@ -26,7 +30,7 @@ Khanak and Sravani-
 
 2. On 31/10 we met Apoorva ma'am and ran the dumbbell topology to plot individual graphs of cwnd data of both Linux and ns-3 stack and cleared their doubts.
 
-2/11-9/11
+### 2/11-9/11
 
 Khanak, Harshal, Sravani-
 
