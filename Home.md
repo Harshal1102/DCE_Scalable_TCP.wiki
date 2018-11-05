@@ -37,16 +37,16 @@ Khanak and Sravani-
 Khanak, Harshal, Sravani-
 
 1. On 2/11, during lab hours we ran the dumbbell topology on scalable TCP on both Linux and ns-3 stack using a different python parsing code.
+ 
+2. On 2/11, we plotted the overlapping graphs cwnd data of both Linux and ns-3 stack and pushed into GitHub. 
 
-2.On 2/11, we plotted the overlapping graphs cwnd data of both Linux and ns-3 stack. 
+3. On 4/11, we Plotted the overlapping graphs of Queue Occupancy and pushed into GitHub.  
 
-3.On 3/11, we Plotted the overlapping graphs of Queue Occupancy.  
+4. On 4/11, started populating the wiki.
 
-4.On 4/11, started populating the wiki.
+5. On 5/11, we met Apoorva ma'am to inquire about the shape of our graphs.
 
-5.On 5/11, we met Apoorva ma'am to inquire about the shape of our graphs.
-
-6.On 5/11, we met Shikha ma'am to clear doubts regarding the the research paper on Scalable TCP.
+6. On 5/11, we met Shikha ma'am to clear doubts regarding the research paper on Scalable TCP.
 
 
 
