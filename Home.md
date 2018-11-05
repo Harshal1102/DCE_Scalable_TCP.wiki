@@ -42,11 +42,12 @@ Khanak, Harshal, Sravani-
 
 3.On 3/11, we Plotted the overlapping graphs of Queue Occupancy.  
 
-4.On 5/11, we met Apoorva ma'am to inquire about the shape of our graphs.
+4.On 5/11, started populating the wiki.
 
-5.On 5/11, we met Shikha ma'am to clear doubts regarding the the research paper on Scalable TCP.
+5.On 5/11, we met Apoorva ma'am to inquire about the shape of our graphs.
 
-6.On 5/11, started populating the wiki.
+6.On 5/11, we met Shikha ma'am to clear doubts regarding the the research paper on Scalable TCP.
+
 
 
 
