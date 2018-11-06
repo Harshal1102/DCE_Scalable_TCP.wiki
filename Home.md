@@ -48,6 +48,8 @@ Khanak, Harshal, Sravani-
 
 6. On 5/11, we met Shikha ma'am to clear doubts regarding the research paper on Scalable TCP.
 
+7. on 7/11, we plotted the overlapping graphs for cwnd data and Queue of both Linux and ns-3 stack, by changing the data rate value in dce-gfc-dumbbell.cc file and graphs are pushed into the GitHub.
+
 
 
 
