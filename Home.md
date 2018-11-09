@@ -50,6 +50,12 @@ Khanak, Harshal, Sravani-
 
 7. on 7/11, we plotted the overlapping graphs for cwnd data and Queue of both Linux and ns-3 stack, by changing the data rate value in dce-gfc-dumbbell.cc file and graphs are pushed into the GitHub.
 
+8. on 8/11, we ran the topology by disabling the dsack, fack and sack. 
+            We reduced the queue buffer size to 100p from 666p to create congestion and observe packet drops.
+            We also ran the topolofy for longer duration (60 sec), as we were not getting packet drops in just 
+            20 sec of simulation.
+            We ran the topology again with a bandwidth of 15ombps between the routers and the node-router links.
+
 
 
 
