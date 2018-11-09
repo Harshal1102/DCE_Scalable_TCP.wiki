@@ -40,7 +40,7 @@ Khanak, Harshal, Sravani-
  
 2. On 2/11, we plotted the overlapping graphs cwnd data of both Linux and ns-3 stack and pushed into GitHub.(overlap 1)
 
-3. On 4/11, we Plotted the overlapping graphs of Queue Occupancy and pushed into GitHub.(overlap 1)
+3. On 4/11, we plotted the overlapping graphs of Queue Occupancy and pushed into GitHub.(overlap 1)
 
 4. On 4/11, started populating the wiki.
 
@@ -54,28 +54,41 @@ Khanak, Harshal, Sravani-
 
 9. On 7/11, we pushed those graphs into GitHub.(overlap 2)
 
-10. on 8/11, we ran the topology by disabling fsack and dsack in Linux stack.
+10. On 8/11, we ran the topology by disabling fsack and dsack in Linux stack as it is not yet implemented in ns-3.
 
-8. On.7/11, significant improvement was observed in the plot as we started to achieve more overlapping graphs.
+11. On.7/11, significant improvement was observed in the plot as we started to achieve more overlapping graphs.
 
-9. On 7/11, we pushed those graphs into GitHub.(overlap 3)
+12. On 7/11, we pushed those graphs into GitHub.(overlap 3)
 
-11. on 8/11, we ran the topology by disabling the sack and reduced the queue buffer size to 100p from 666p to create congestion and observe packet drops.
+13.On 8/11, we ran the topology by disabling the sack and reduced the queue buffer size to 100p from 666p to create more congestion and observe packet drops.
             
-9. On 7/11, we pushed those graphs into GitHub.(overlap 4)
+14. On 8/11, significant improvement was observed in the plot as we noticed that a previously increasing graph also started to show decreasing behavior which indicated that packet losses were occurring and congestion was being formed.
 
-12. We also ran the topology for longer duration (60 sec), as we were not able to observe and analyse packet drops in just 20 sec of simulation.
+15. On 8/11, we pushed those graphs into GitHub.(overlap 4)
+
+16. On 8/11, we also ran the simulation for longer duration, i.e. 60 sec instead of 20 sec, as we were not able to observe and analyse packet drops in just 20 sec of simulation.
             
-8. On.7/11, Significant improvement was observed in the plot as we started to achieve overlapping graphs.
-
-9. On 7/11, we pushed those graphs into GitHub.(overlap 5)
-
-13. We ran the topology again with a bandwidth of 150 Mbps between the routers and the node-router links.
-
-8. On.7/11, Significant improvement was observed in the plot as we started to achieve overlapping graphs.
-
-9. On 7/11, we pushed those graphs into GitHub.(overlap 6)
+17. On 8/11, Significant improvement was observed in the plot as we were able to analyse the data in a better manner.
 
 
+### 9/11 to 16/11
+
+Khanak, Harshal, Sravani-
+
+1. On 9/11, we pushed those graphs into GitHub.(overlap 5)
+
+2. On 9/11 we ran the topology again with a bandwidth of 150 Mbps between the routers and the node-router links keeping the queue size as 100p.
+
+3. On 9/11, significant improvement was observed in the plot as we started to notice a lot of activity happening during the simulation. This is because the Scalable TCP is a high-bandwidth Protocol, hence it works best and is highly effective for high bandwidth values. 
+
+4. On 9/11, we observed that the Queue Buffer was starting to saturate and and drop packets, and also recover from the congestion.
+
+5. On 9/11, we pushed those graphs into GitHub.(overlap 6)
+
+6. On 9/11 we ran the topology again with a bandwidth of 100 Mbps between the routers and the node-router links keeping the queue size as 100p.
+
+7. On 9/11, significant improvement was observed in the plot as we started to notice a lot of activity happening during the simulation. However these graphs were more regular than previous graphs. 
+
+8. On 9/11, we pushed those graphs into GitHub.(overlap 7)
 
 
