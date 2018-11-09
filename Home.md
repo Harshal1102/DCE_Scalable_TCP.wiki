@@ -52,16 +52,31 @@ Khanak, Harshal, Sravani-
 
 8. On.7/11, Significant improvement was observed in the plot as we started to achieve overlapping graphs.
 
-9. On 7/11, we pushed those graphs into GitHub.
+9. On 7/11, we pushed those graphs into GitHub.(overlap 2)
 
-10. on 8/11, we ran the topology by disabling the dsack, fack.
+10. on 8/11, we ran the topology by disabling the dsack, fack.(overlap 3)
 
-11. on 8/11, we ran the topology by disabling the sack 
-            We reduced the queue buffer size to 100p from 666p to create congestion and observe packet drops.
-            We also ran the topolofy for longer duration (60 sec), as we were not getting packet drops in just 
-            20 sec of simulation.
-            We ran the topology again with a bandwidth of 15ombps between the routers and the node-router links.
+8. On.7/11, Significant improvement was observed in the plot as we started to achieve overlapping graphs.
 
+9. On 7/11, we pushed those graphs into GitHub.(overlap 2)
+
+11. on 8/11, we ran the topology by disabling the sack and reduced the queue buffer size to 100p from 666p to create congestion and observe packet drops.(overlap 4)
+            
+8. On.7/11, Significant improvement was observed in the plot as we started to achieve overlapping graphs.
+
+9. On 7/11, we pushed those graphs into GitHub.(overlap 2)
+
+12. We also ran the topology for longer duration (60 sec), as we were not getting packet drops in just 20 sec of simulation.(overlap 5)
+            
+8. On.7/11, Significant improvement was observed in the plot as we started to achieve overlapping graphs.
+
+9. On 7/11, we pushed those graphs into GitHub.(overlap 2)
+
+13. We ran the topology again with a bandwidth of 15ombps between the routers and the node-router links.
+
+8. On.7/11, Significant improvement was observed in the plot as we started to achieve overlapping graphs.
+
+9. On 7/11, we pushed those graphs into GitHub.(overlap 2)
 
 
 
