@@ -48,9 +48,15 @@ Khanak, Harshal, Sravani-
 
 6. On 5/11, we met Shikha ma'am to clear doubts regarding the research paper on Scalable TCP.
 
-7. on 7/11, we plotted the overlapping graphs for cwnd data and Queue of both Linux and ns-3 stack, by changing the data rate value in dce-gfc-dumbbell.cc file and graphs are pushed into the GitHub.
+7. On 7/11, we plotted the overlapping graphs for cwnd data and Queue of both Linux and ns-3 stack, by changing the data rate value to 10 Mbps from node to router and 1 Mbps from router to router in dce-gfc-dumbbell.cc file.
 
-8. on 8/11, we ran the topology by disabling the dsack, fack and sack. 
+8. On.7/11, Significant improvement was observed in the plot as we started to achieve overlapping graphs.
+
+9. On 7/11, we pushed those graphs into GitHub.
+
+10. on 8/11, we ran the topology by disabling the dsack, fack.
+
+11. on 8/11, we ran the topology by disabling the sack 
             We reduced the queue buffer size to 100p from 666p to create congestion and observe packet drops.
             We also ran the topolofy for longer duration (60 sec), as we were not getting packet drops in just 
             20 sec of simulation.
