@@ -91,6 +91,7 @@ Khanak, Harshal, Sravani-
 
 8. On 9/11, we pushed those graphs into GitHub.(overlap 7)
 
-9. while trying to simulate for higher bandwidth and queue size we faced memory constraint and hence were unable to run the topology for some parameter values.
+9. While trying to simulate for higher bandwidth and queue size we faced memory constraint and hence were unable to run the topology for some parameter values.
 
+10. On 10/11, we started to write a google doc on our project mentioning every detail of our entire process.
 
