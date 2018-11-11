@@ -95,3 +95,4 @@ Khanak, Harshal, Sravani-
 
 10. On 10/11, we started to write a google doc on our project mentioning every detail of our entire process.
 
+11. On 11/11, we ran the topology with higher data rates of 1Gbps between node and router and 2.47 Gbps between routers and observed the graphs. We altered with different Q sizes and saw if the plots had any significant changes in patterns.
